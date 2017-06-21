@@ -1,10 +1,10 @@
 # Building Java2Script itself
 
-If you just want to use Java2Script to run your Java code as JavaScript you don't need the information on this page. However if you want to build Java2Script itself, e.g. to contribute to its development this page gives describes how to setup you environment end actually build Java2Script.
+If you just want to use Java2Script to run your Java code as JavaScript you don't need the information on this page. However if you want to build Java2Script itself, e.g. to contribute to its development this page describes how you can actually build Java2Script.
 
 ## Get the Source Code
 
-Clone the Java2Script git repository to your local machine (https://github.com/java2script/java2script.git)
+Clone the Java2Script Git repository to your local machine (https://github.com/java2script/java2script.git)
 
 ## Import the projects into Eclipse
 
