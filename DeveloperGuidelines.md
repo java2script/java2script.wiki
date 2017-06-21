@@ -2,7 +2,7 @@
 
 (Work in Progress)
 
-## Commented-Out Code<a name="CommentedOutCode"></a>
+## Commented-Out Code
 
 - Rule 0: Commenting out code is ok, commiting commented-out code is not
 - Rule 1: Don’t check in modules that have commented-code
