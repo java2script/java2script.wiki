@@ -1,4 +1,4 @@
 # Java2Script
 
-- [Setup](Setup)
+- [Building Java2Script itself](BuildingJ2S)
 - [Compiler Options](CompilerOptions)
