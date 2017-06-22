@@ -1,6 +1,8 @@
 # Developer Guidelines
 
-(Work in Progress)
+(Applicable to source code in the 'master' branch. As the source code of a pull request for "java2script/java2script" will be merged into the "master" branch the rules also apply to the source code in pull requests.)
+
+_(Work in Progress)_
 
 ## Commented-Out Code
 
