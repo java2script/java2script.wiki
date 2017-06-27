@@ -1,3 +1,5 @@
+_(Work in Progress)_
+
 # Install Java2Script
 
 Make sure you have Eclipse 4.6.* oil later installed (e.g. from [eclipse.org](http://www.eclipse.org) or its mirrors). 
@@ -7,7 +9,7 @@ We assume Eclipse is installed at `%ECLIPSE_HOME%` (e.g. `C:\eclipse`). For Mac 
 ## Expand Installation File
 At ??? FIXME ??? you'll find the most current Java2Script plugins in a zip file. The file name contains the number of the matching Eclipse version, e.g. `j2s-eclipse-4.6.1-20151231` for Eclipse 4.6.1.
 
-Expand that zip file. 
+Download and expand that zip file. 
 
 ## Copy plugins to Eclipse
 
