@@ -9,6 +9,6 @@ _(Requires environment as described in [Building Java2Script itself](BuildingJ2S
   - Check the output. If it contains errors like `java.io.FileNotFoundException: ... j2slib.z.js`
     - repeat: Right-click "build/build.xml" and select "Run As > Ant Build"
     - (See [issue #15](https://github.com/java2script/java2script/issues/15) for details)
-  - In the project directory you find a directory `j2slib` with the freshly build runtime library.
+  - In the project directory of 'net.sf.j2s.lib' you will find a directory `j2slib` with the freshly build runtime library.
 
  
