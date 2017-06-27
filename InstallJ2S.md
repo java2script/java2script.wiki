@@ -2,7 +2,7 @@ _(Work in Progress)_
 
 # Install Java2Script
 
-Make sure you have Eclipse 4.6.* oil later installed (e.g. from [eclipse.org](http://www.eclipse.org) or its mirrors). 
+Make sure you have Eclipse 4.6.* or later installed (e.g. from [eclipse.org](http://www.eclipse.org) or its mirrors). 
 
 We assume Eclipse is installed at `%ECLIPSE_HOME%` (e.g. `C:\eclipse`). For Mac OSX `%ECLIPSE_HOME%` refers to the `Contents/Eclipse` directory inside the application package.
 
