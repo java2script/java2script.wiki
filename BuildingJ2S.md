@@ -5,24 +5,8 @@ _(Work in progress)_
 If you just want to use Java2Script to run your Java code as JavaScript you don't need the information on this page. However if you want to build Java2Script itself, e.g. to contribute to its development, this page describes how you can actually build Java2Script.
 
 ## Preparation
-Make sure you have Eclipse 4.6.* or later installed (e.g. from [eclipse.org](http://www.eclipse.org) or its mirrors). 
 
-We assume Eclipse is installed at `%ECLIPSE_HOME%` (e.g. `C:\eclipse`). For Mac OSX `%ECLIPSE_HOME%` refers to the `Contents/Eclipse` directory inside the application package.
-
-## Install Java2Script Plugins
-
-At ???FIXME??? you'll find the most current Java2Script plugins in a zip file. The file name contains the number of the matching Eclipse version, e.g. `j2s-eclipse-4.5.1-20151231` for Eclipse 4.5.1.
-
-Expand that zip file. 
-
-If you have installed earlier versions of Java2Script, please remove all `net.sf.j2s.*` files or folders from `%ECLIPSE_HOME%/plugins`.
-
-Copy all files and folders from the expanded zip file into `%ECLIPSE_HOME%/plugins`. These are the files/folders to copy:
-
-- `net.sf.j2s.ajax_2.0.0/`
-- `net.sf.j2s.lib_2.0.0/`
-- `net.sf.j2s.core_2.0.0.jar`
-- `net.sf.j2s.ui_2.0.0.jar`
+Make sure you have Eclipse and the Java2Script plugins installed. (See [Install Java2Script](InstallJ2S))
 
 ## Get the Java2Script Source Code
 
@@ -36,7 +20,7 @@ Clone the Java2Script Git repository to your local machine. (https://github.com/
   - Select "File > Import... > General > Existing Projects into Workspace"
   - (The "Import" dialog opens)
   - In "Select root directory:" select the java2script root directory from the cloned Git repository (contains "demo", "incubator", "sources", "tests")
-  - In the "Projects" list uncheck the following projects
+  - In the "Projects" list uncheck the following projects, to exclude them from the workspace:
     - net.sf.j2s.doc.user-guide
     - net.sf.j2s.java.org.eclipse.core.commands
     - net.sf.j2s.java.org.eclipse.core.runtime
