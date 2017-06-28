@@ -13,6 +13,6 @@ _(Requires environment as described in [Building Java2Script itself](BuildingJ2S
 
 ## Symbolic/Soft Link to j2slib
 
-By default Java2Script applications will use the `j2slib` installed in the plugin directory of Eclipse, at `%ECLIPSE_HOME%/plugins/net.sf.j2s.lib_x.y.z/j2slib` ([About %ECLIPSE_HOME%](EclipseHome)). 
+By default Java2Script applications will use the `j2slib` installed in the plugin directory of Eclipse, at `%ECLIPSE_HOME%/plugins/net.sf.j2s.lib_x.y.z/j2slib`. (Details on [%ECLIPSE_HOME%](EclipseHome)). 
 
 If you are frequently editing the j2slib sources you may want to replace the `j2slib` directory in the Eclipse directory with a symbolic/soft link to the `j2slib` directory in the project directory of 'net.sf.j2s.lib'. This way Java2Script applications will always use the must recently build `j2slib`.
