@@ -26,3 +26,5 @@ _(Make sure the just build `j2slib` is used when running Java2Script code. See '
 - Select "Run as > Java2Script Unit Test"
 
 While running the test output is written to the 'J2S Console' in Eclipse.
+
+Click the button 'Run in External Browser' in the 'J2S Console' to re-run the test in an external browser. Especially when debugging JavaScript code using an external browser (and its 'Developer Tools') is the preferred way to go.
