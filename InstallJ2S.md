@@ -4,8 +4,6 @@ _(Work in Progress)_
 
 Make sure you have Eclipse 4.6 or later installed (e.g. from [eclipse.org](http://www.eclipse.org) or its mirrors). 
 
-We assume Eclipse is installed at `%ECLIPSE_HOME%` (e.g. `C:\eclipse`). For Mac OSX `%ECLIPSE_HOME%` refers to the `Contents/Eclipse` directory inside the application package.
-
 ## Expand Installation File
 At (??? FIXME: Official Download-Location for Java2Script plugins ???) you'll find the most current Java2Script plugins in a zip file. The file name contains the number of the matching Eclipse version, e.g. `j2s-2.0.0-v20160624-eclipse-4.6` for Eclipse 4.6.
 
@@ -13,7 +11,7 @@ Download and expand that zip file.
 
 ## Copy plugins to Eclipse
 
-If you have installed earlier versions of Java2Script, please remove all `net.sf.j2s.*` files or folders from `%ECLIPSE_HOME%/plugins`.
+If you have installed earlier versions of Java2Script, please remove all `net.sf.j2s.*` files or folders from `%ECLIPSE_HOME%/plugins`.  (Details on [%ECLIPSE_HOME%](EclipseHome)).
 
 Copy all files and folders from the expanded zip file into `%ECLIPSE_HOME%/plugins`. These are the files/folders to copy:
 
