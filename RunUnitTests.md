@@ -13,7 +13,7 @@ I.e. when starting Ant from the command line (in the 'net.sf.j2s.lib' directory)
 When starting Ant from within Eclipse:
 
 - Right-click "build/build.xml" and select "Run As > Ant Build..." 
-- _(A 'Edit Configuration' dialog appears.)_
+- _(An 'Edit Configuration' dialog appears.)_
 - In the 'Main' tab find the 'Arguments:' field and enter:
   - `-Dj2s.lib.include.junit=true`
 - Click 'Run'
