@@ -4,5 +4,5 @@
 - [Compiler Options](CompilerOptions)
 - [Building Java2Script itself](BuildingJ2S)
 - [Building j2slib (The Runtime Library)](BuildingJ2SLib)
-- [Run Unit Tests](RunUnitTests)
+- [Run Java2Script Unit Tests](RunUnitTests)
 - [Developer Guidelines](DeveloperGuidelines)
